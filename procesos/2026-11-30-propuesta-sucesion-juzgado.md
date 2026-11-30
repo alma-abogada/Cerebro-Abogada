@@ -1,0 +1,9 @@
+# 2026-11-30 · Propuesta de servicios · sucesión intestamentaria por juzgado (caso M.C.R.)
+
+- **Qué pidió:** cambiar una propuesta que ya tenía (Word, feb-2026) de notaría a juzgado y poner el valor nuevo.
+- **Ojo:** la propuesta original es de sucesorio *intestamentario* (no testamentario); se dejó así.
+- **Honorarios:** 10% sobre el 50% del valor total de la propiedad ($1,200,000 → base $600,000 → $60,000).
+- **Cambios:** juzgado en vez de notaría; se quitan honorarios notariales de la tabla; etapas del juicio (inicio, auto declarativo de herederos y albacea, gastos administrativos, sentencia de adjudicación); fecha 30-nov-2026; se quitó la mención "lo comentado el 29 de enero"; firma corregida a "Castillo".
+- **En amarillo para que Alma confirme:** nombre del juzgado, reparto de pagos (20,000 / 15,000 / 14,700 gastos / 25,000) y los 8 meses.
+- **Quedó en:** `privado/entregables/2026-11-30-propuesta-sucesion-juzgado-MCR/` (Word y PDF) y copia en su carpeta del Escritorio del caso.
+- El PDF sale de 3 hojas (2 en blanco con la papelería) igual que el original.
