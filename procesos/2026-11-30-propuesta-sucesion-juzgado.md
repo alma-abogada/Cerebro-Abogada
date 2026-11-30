@@ -7,3 +7,6 @@
 - **En amarillo para que Alma confirme:** nombre del juzgado, reparto de pagos (20,000 / 15,000 / 14,700 gastos / 25,000) y los 8 meses.
 - **Quedó en:** `privado/entregables/2026-11-30-propuesta-sucesion-juzgado-MCR/` (Word y PDF) y copia en su carpeta del Escritorio del caso.
 - El PDF sale de 3 hojas (2 en blanco con la papelería) igual que el original.
+
+## Ajuste del mismo día
+- Honorarios suben al 15% sobre el 50% ($600,000) → $90,000. Pagos de honorarios escalados en la misma proporción: 30,000 / 22,500 / 37,500; gastos administrativos siguen en 14,700. Siguen en amarillo para confirmar.
