@@ -10,3 +10,4 @@
 
 ## Ajuste del mismo día
 - Honorarios suben al 15% sobre el 50% ($600,000) → $90,000. Pagos de honorarios escalados en la misma proporción: 30,000 / 22,500 / 37,500; gastos administrativos siguen en 14,700. Siguen en amarillo para confirmar.
+- Se agrega párrafo (después del de gastos adicionales) con pagos ya cubiertos a la fecha: $25,000, $10,000 y $14,700 (total $49,700). Se compactaron los espacios entre párrafos para que la firma siga en la primera hoja.
