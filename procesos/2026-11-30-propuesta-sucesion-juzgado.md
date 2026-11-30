@@ -12,3 +12,4 @@
 - Honorarios suben al 15% sobre el 50% ($600,000) → $90,000. Pagos de honorarios escalados en la misma proporción: 30,000 / 22,500 / 37,500; gastos administrativos siguen en 14,700. Siguen en amarillo para confirmar.
 - Se agrega párrafo (después del de gastos adicionales) con pagos ya cubiertos a la fecha: $25,000, $10,000 y $14,700 (total $49,700). Se compactaron los espacios entre párrafos para que la firma siga en la primera hoja.
 - Se agrega al mismo párrafo el saldo pendiente: $55,000 (total $104,700 − pagado $49,700).
+- Alma eligió que los $14,700 de gastos administrativos ya pagados se usaron en la notaría: para el juicio se ocupan otros $14,700. Párrafo separado por concepto: pagado $35,000 honorarios + $14,700 gastos (total $49,700); pendiente $55,000 honorarios + $14,700 gastos = $69,700. Se ensanchó la columna de etapas de la tabla para que todo quepa en una hoja.
