@@ -14,3 +14,5 @@
 - Se agrega al mismo párrafo el saldo pendiente: $55,000 (total $104,700 − pagado $49,700).
 - Alma eligió que los $14,700 de gastos administrativos ya pagados se usaron en la notaría: para el juicio se ocupan otros $14,700. Párrafo separado por concepto: pagado $35,000 honorarios + $14,700 gastos (total $49,700); pendiente $55,000 honorarios + $14,700 gastos = $69,700. Se ensanchó la columna de etapas de la tabla para que todo quepa en una hoja.
 - Alma confirmó juzgado, montos de la tabla y 8 meses; se quitó el amarillo. Propuesta terminada.
+- Juzgado: "Juzgado de Primera Instancia Civil de Tecate, Baja California". Fuente: un expediente de sucesión de Alma de 2026 en Tecate ("Juzgado de 1era Inst. Civil de Tecate") y el PJBC (que enlista un "Juzgado Primero de Primera Instancia Civil de Tecate"). Se dejó sin número para no amarrarlo a un juzgado en específico.
+- Pie de página: se cambió en la imagen del Word el teléfono viejo por 664 569 1337 (se tapó el número anterior con el mismo fondo rojo).
