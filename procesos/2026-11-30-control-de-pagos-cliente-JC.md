@@ -8,3 +8,8 @@
   que se calculan solos. Ya registrados los 3 primeros pagos.
 - **Dónde quedó:** en `privado/entregables/` (carpeta del 30-nov) y copia en Escritorio\ENTREGABLES CLAUDE.
 - **Siguiente vez:** si pide otra tabla así, proponer skill (`al-crear-skill`).
+
+## Ajuste (mismo día)
+- Alma prefirió una tabla más sencilla: sin fechas ni días de retraso. Cada renglón es "Pago 1" o "Pago 2" del mes
+  (de oct-2026 a may-2027) y una lista para elegir "Pagado" o "Pendiente". Total pagado, saldo y pagos que faltan se calculan solos.
+- **Preferencia:** en sus controles de pago le importa saber si se cumplió cada pago del mes, no la fecha exacta en que pagaron.
