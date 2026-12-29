@@ -14,6 +14,8 @@
 - [ ] **Redactor de documentos:** crear documentos, contratos o lo que Alma pida, e ir escribiendo juntas sus reglas (estructura, cláusulas base, estilo, qué nunca debe faltar). Se apoya en lo que ya existe (`al-documento`, `al-contrato-servicios`). (pedido 2026-11-15)
 - [ ] **Auditor de documentos:** revisión previa cuando alguien le entrega un documento a Alma, antes de dárselo al cliente: qué revisar, qué avisarle y en qué formato entregarle las observaciones. Definir juntas la lista de revisión. (pedido 2026-11-15)
 
+- [ ] **Calendario de revalidaciones anuales:** aviso 2 meses antes del vencimiento de cada cliente. Se cobran en 2 facturas. Falta que Alma dé la lista con fechas y costos. (pedido 2026-12-29)
+
 ## Lo está haciendo Antetodo
 - [ ] Revisión a la semana de la instalación
 
