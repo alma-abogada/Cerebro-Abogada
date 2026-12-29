@@ -16,6 +16,8 @@
 
 - [ ] **Calendario de revalidaciones anuales:** aviso 2 meses antes del vencimiento de cada cliente. Se cobran en 2 facturas. Falta que Alma dé la lista con fechas y costos. (pedido 2026-12-29)
 
+- [ ] **Nueva unidad de negocio:** cuando haya el primer cliente confirmado, agregar su propia pestaña al Excel de pagos 2027, separada de lo demás y con control de comisiones por colaboradora. Falta definir servicio, reparto y cómo factura cada quien. (pedido 2026-12-29)
+
 ## Lo está haciendo Antetodo
 - [ ] Revisión a la semana de la instalación
 
